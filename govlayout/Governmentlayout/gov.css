@@ -1,0 +1,7 @@
+.navbar{
+background-color: rgb(14, 35, 85);
+    color: white;
+     position: sticky;
+     height:50px;
+     width:100%;
+     max-width: 2000px;}

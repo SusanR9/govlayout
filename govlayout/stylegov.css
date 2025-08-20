@@ -1,0 +1,344 @@
+body,html{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden; 
+}
+
+.container{   
+     background-position: top;
+     font-family: poppins;
+     margin: 0;
+    
+}
+.imageoverlay{
+  background-color: #2094F3;
+  width:500px;
+ 
+}
+.navb{
+  max-width: fit-content;
+}
+
+
+.contcolor{
+ opacity: 0.2;
+    width:1400px;
+     height:400px;
+     margin-left:-10px;  
+}
+.card{
+  margin-left: 2%;
+}
+.schemes{
+  background-color: white;
+  margin-left: 7%;
+}
+.top-left {
+  position: absolute;
+  top: 10px;
+  padding:180px;
+  left: 20px;
+}
+.bottom-left{
+  position: absolute;
+  top:50px;
+  padding:300px;
+  left:-7%;
+}
+.card-container {
+       display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(30px, 2fr)); 
+       
+    } 
+  
+.dropdown{
+border-color: gray;
+  margin-left:4%;
+  margin-top:-0%;
+}
+.img{
+  width:20px;
+  height:10px;
+}
+.search{
+  margin-left:-2%;
+}
+.logo{
+  margin-right:300px;
+}
+.container-fluid{
+  background-color: rgb(14, 35, 85) ;
+  height:70px;
+  margin-top: -7%;
+  margin-left:-20%;
+
+}
+.cont{
+  gap:20%;
+}
+ .nav-container{
+    background-color: #2094F3;
+     background-position: top;
+     position: sticky;
+     width:1300px;
+     height:80px;
+margin-left:1px;
+font-display: white;
+ font-size: larger;
+ }
+
+.nav1-container{
+    background-color: rgb(14, 35, 85);
+    color: white;
+     position: sticky;
+     height:50px;
+     width:200%;
+
+
+}
+.btndesign{
+  padding: 0%;
+}
+.grid-box{
+  display: grid;
+  grid-template-columns: 1fr; 
+  grid-template-rows: repeat(3,1fr);
+        gap: 20px; 
+}
+.col2{
+  border-color: black;
+}
+.card-body{
+  text-align: center;
+  padding:2%;
+  
+}
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+}
+.c1{
+  width:550%;
+  height:50px;
+  box-shadow: 5px 5px 5px black;
+}
+.c2{
+  width:550%;
+  height:50px;
+  box-shadow: 5px 5px 5px black;
+}
+.iconcard{
+  margin-left:-18%;
+
+}
+.col3{
+  margin-left:-6%;
+}
+.col{
+  margin-right:-5%;
+}
+.col2{
+    margin-right:-50%;
+}
+.dd5{
+ background-color:rgb(163, 40, 40);
+}
+.icon-circle {
+  background-color: #007BFF; 
+  color: white;
+  width: 80%;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+.bi-truck-flatbed{
+  color: #007BFF;
+}
+
+.bi-mortarboard{
+color: #007BFF;
+box-sizing: border-box;
+border-radius:10px;
+width:100%;
+height:550%;
+
+font-size: x-large;
+
+}
+.bi-house-door{
+  color: #007BFF;
+}
+.bi-suitcase-lg{
+  color: #007BFF;
+}
+.bi-sun{
+  color: #007BFF;
+}
+.footcont{
+  width:60%;
+}
+.bi-facebook{
+  font-size:15px; 
+  width: 32px; 
+  height: 32px;
+}
+.bi-instagram{
+  font-size:15px; 
+  width: 32px; 
+  height: 32px;
+}
+.bi-twitter{
+  font-size:15px; 
+  width: 32px; 
+  height: 32px;
+}
+.bi-youtube{
+  font-size:15px; 
+  width: 32px; 
+  height: 32px;
+}
+ul.no-bullets{
+  list-style-type: none;
+  padding: 0;           
+  margin-left:10%; 
+  text-align:left ; 
+  color:""
+
+}
+
+.bi-calendar{
+  color:#f1f3f4;
+
+}
+
+.notification {
+
+  color: white;
+  padding: 15px 26px;
+  position: relative;
+  border-radius: 1px;
+}
+
+
+
+.notification .badge {
+  position: absolute;
+  top: -35px;
+  right: -230px;
+  margin-left:15%;
+  padding: 1px 4px;
+  border-radius: 50%;
+  background: red;
+  color: white;
+}
+.bi-heart{
+color: #007BFF;
+
+background-size: 50%;
+}
+.btnreg{
+  background-color: white;
+  color: #007BFF;
+ 
+}
+.cnt{
+  border-color: gray;
+}
+.col{
+  border-color: gray;
+}
+
+.registration-section {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.registration-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.registration-form .form-group {
+  margin-bottom: 20px;
+}
+
+.registration-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.registration-form input,
+.registration-form select,
+.registration-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.registration-form input:focus,
+.registration-form select:focus,
+.registration-form textarea:focus {
+  border-color: #007BFF;
+  outline: none;
+}
+
+.schemes{
+  flex-wrap: wrap;
+}
+.btn-submit {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.btn-submit:hover {
+  background: #0056b3;
+}
+  /* 📱 Mobile styles */
+    @media (max-width: 1025px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #726C27; /* Dark green shade */
+        position: absolute;
+        top: 60px;
+        left: 0;
+        padding: 10px 0;
+      }
+
+      .nav-container ul.nav justify-content-right {
+        display: flex;
+      }
+
+      .nav-container ul li {
+        margin: 10px 0;
+        text-align: center;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+    }
+
+
